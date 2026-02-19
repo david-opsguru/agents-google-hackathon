@@ -1,0 +1,191 @@
+{
+  "student_id": "student001",
+  "course_id": "cs101",
+  "student_name": "Alex Johnson",
+  "assignments": [
+    {
+      "assignment_id": "a1",
+      "assignment_name": "Assignment 1: Arrays and Linked Lists",
+      "topic": "Data Structures Basics",
+      "grade": 85.0,
+      "max_grade": 100.0,
+      "feedback": "Good understanding of arrays. However, you lost points on the linked list implementation - your insert method had an off-by-one error when inserting at the end of the list. Also, the time complexity analysis for deletion was incorrect (you wrote O(1) but it's O(n) for singly linked lists).",
+      "date_submitted": "2026-01-15",
+      "questions": [
+        {
+          "question_id": "q1",
+          "question": "Implement array operations",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Perfect implementation"
+        },
+        {
+          "question_id": "q2",
+          "question": "Implement linked list insert/delete",
+          "points_earned": 12.0,
+          "points_possible": 20.0,
+          "feedback": "Insert method has off-by-one error at end of list"
+        },
+        {
+          "question_id": "q3",
+          "question": "Analyze time complexity",
+          "points_earned": 13.0,
+          "points_possible": 20.0,
+          "feedback": "Incorrect complexity for linked list deletion"
+        },
+        {
+          "question_id": "q4",
+          "question": "Compare array vs linked list",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Excellent comparison"
+        },
+        {
+          "question_id": "q5",
+          "question": "Implement stack using array",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Clean implementation"
+        }
+      ]
+    },
+    {
+      "assignment_id": "a2",
+      "assignment_name": "Assignment 2: Algorithm Analysis",
+      "topic": "Big-O Notation and Complexity",
+      "grade": 72.0,
+      "max_grade": 100.0,
+      "feedback": "You need to work on analyzing nested loops and recursive algorithms. You incorrectly identified the complexity of the recursive fibonacci as O(n) when it's actually O(2^n). Also, your analysis of the nested loop problem missed that the inner loop depends on the outer loop variable. Review the lecture notes on recurrence relations.",
+      "date_submitted": "2026-01-29",
+      "questions": [
+        {
+          "question_id": "q1",
+          "question": "Analyze simple loop complexity",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Correct"
+        },
+        {
+          "question_id": "q2",
+          "question": "Analyze nested loops",
+          "points_earned": 10.0,
+          "points_possible": 20.0,
+          "feedback": "Missed that inner loop depends on outer variable"
+        },
+        {
+          "question_id": "q3",
+          "question": "Analyze recursive fibonacci",
+          "points_earned": 5.0,
+          "points_possible": 20.0,
+          "feedback": "Incorrect - it's O(2^n) not O(n)"
+        },
+        {
+          "question_id": "q4",
+          "question": "Compare algorithm efficiency",
+          "points_earned": 17.0,
+          "points_possible": 20.0,
+          "feedback": "Good comparison, minor notation errors"
+        },
+        {
+          "question_id": "q5",
+          "question": "Best/worst case analysis",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Excellent analysis"
+        }
+      ]
+    },
+    {
+      "assignment_id": "a3",
+      "assignment_name": "Assignment 3: Sorting Algorithms",
+      "topic": "Sorting",
+      "grade": 78.0,
+      "max_grade": 100.0,
+      "feedback": "Your merge sort implementation works but has a memory leak - you're not properly managing the temporary arrays. The quick sort partition logic is incorrect when all elements are equal. You also need to review when to use which sorting algorithm - your answer about choosing bubble sort for large datasets shows a misunderstanding.",
+      "date_submitted": "2026-02-12",
+      "questions": [
+        {
+          "question_id": "q1",
+          "question": "Implement bubble sort",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Correct implementation"
+        },
+        {
+          "question_id": "q2",
+          "question": "Implement merge sort",
+          "points_earned": 15.0,
+          "points_possible": 20.0,
+          "feedback": "Works but has memory management issues"
+        },
+        {
+          "question_id": "q3",
+          "question": "Implement quick sort",
+          "points_earned": 12.0,
+          "points_possible": 20.0,
+          "feedback": "Partition logic fails with duplicate elements"
+        },
+        {
+          "question_id": "q4",
+          "question": "Analyze sorting stability",
+          "points_earned": 18.0,
+          "points_possible": 20.0,
+          "feedback": "Good understanding, minor details missed"
+        },
+        {
+          "question_id": "q5",
+          "question": "Choose appropriate sorting algorithm",
+          "points_earned": 13.0,
+          "points_possible": 20.0,
+          "feedback": "Incorrect recommendation for large datasets"
+        }
+      ]
+    },
+    {
+      "assignment_id": "a4",
+      "assignment_name": "Assignment 4: Trees and BST",
+      "topic": "Binary Search Trees",
+      "grade": 88.0,
+      "max_grade": 100.0,
+      "feedback": "Strong work overall. Your BST insert and search are correct. Minor issue with the delete operation - you didn't handle the case where the node to delete has two children correctly (should use inorder successor or predecessor). Tree traversal implementations are all correct.",
+      "date_submitted": "2026-02-19",
+      "questions": [
+        {
+          "question_id": "q1",
+          "question": "Implement BST insert",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Perfect"
+        },
+        {
+          "question_id": "q2",
+          "question": "Implement BST search",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "Correct implementation"
+        },
+        {
+          "question_id": "q3",
+          "question": "Implement BST delete",
+          "points_earned": 15.0,
+          "points_possible": 20.0,
+          "feedback": "Two-children case not handled correctly"
+        },
+        {
+          "question_id": "q4",
+          "question": "Implement tree traversals",
+          "points_earned": 20.0,
+          "points_possible": 20.0,
+          "feedback": "All traversals correct"
+        },
+        {
+          "question_id": "q5",
+          "question": "Analyze BST complexity",
+          "points_earned": 13.0,
+          "points_possible": 20.0,
+          "feedback": "Didn't explain worst case scenario clearly"
+        }
+      ]
+    }
+  ]
+}

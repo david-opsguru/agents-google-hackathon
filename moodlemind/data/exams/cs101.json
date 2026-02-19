@@ -1,0 +1,236 @@
+{
+  "course_id": "cs101",
+  "course_name": "Introduction to Data Structures and Algorithms",
+  "exams": [
+    {
+      "exam_id": "midterm_2025_fall",
+      "exam_date": "2025-10-15",
+      "exam_type": "midterm",
+      "total_points": 100,
+      "topics_covered": [
+        "Data Structures Basics",
+        "Big-O Notation and Complexity",
+        "Sorting",
+        "Binary Search Trees"
+      ],
+      "questions": [
+        {
+          "question_id": "m1_q1",
+          "text": "Explain the difference between arrays and linked lists. When would you choose one over the other?",
+          "question_type": "short_answer",
+          "points": 10,
+          "topic": "Data Structures Basics",
+          "difficulty": "easy"
+        },
+        {
+          "question_id": "m1_q2",
+          "text": "Implement a function to reverse a singly linked list in-place. Analyze its time and space complexity.",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Data Structures Basics",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "m1_q3",
+          "text": "What is the time complexity of the following code? Explain your reasoning.\n\nfor i in range(n):\n    for j in range(i, n):\n        print(i, j)",
+          "question_type": "analysis",
+          "points": 15,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "m1_q4",
+          "text": "Analyze the time complexity of recursive fibonacci. Why is it inefficient? How can you improve it?",
+          "question_type": "analysis",
+          "points": 15,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "hard"
+        },
+        {
+          "question_id": "m1_q5",
+          "text": "Implement merge sort and explain why it has O(n log n) time complexity.",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Sorting",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "m1_q6",
+          "text": "Given a BST, write a function to find the kth smallest element. What is the time complexity?",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Binary Search Trees",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "exam_id": "final_2025_fall",
+      "exam_date": "2025-12-10",
+      "exam_type": "final",
+      "total_points": 150,
+      "topics_covered": [
+        "Data Structures Basics",
+        "Big-O Notation and Complexity",
+        "Sorting",
+        "Binary Search Trees",
+        "Graph Algorithms"
+      ],
+      "questions": [
+        {
+          "question_id": "f1_q1",
+          "text": "Implement a stack that supports push, pop, and getMin operations, all in O(1) time.",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Data Structures Basics",
+          "difficulty": "hard"
+        },
+        {
+          "question_id": "f1_q2",
+          "text": "Compare the time complexity of binary search on a sorted array vs searching in a balanced BST. When would you prefer one over the other?",
+          "question_type": "analysis",
+          "points": 15,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "f1_q3",
+          "text": "Implement quicksort with proper pivot selection. Explain the worst case and how to avoid it.",
+          "question_type": "coding",
+          "points": 25,
+          "topic": "Sorting",
+          "difficulty": "hard"
+        },
+        {
+          "question_id": "f1_q4",
+          "text": "Write a function to validate if a binary tree is a valid BST. Consider all edge cases.",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Binary Search Trees",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "f1_q5",
+          "text": "Implement BFS and DFS for graph traversal. Compare their use cases and space complexity.",
+          "question_type": "coding",
+          "points": 30,
+          "topic": "Graph Algorithms",
+          "difficulty": "hard"
+        },
+        {
+          "question_id": "f1_q6",
+          "text": "Explain Dijkstra's algorithm and implement it. What are its limitations?",
+          "question_type": "coding",
+          "points": 25,
+          "topic": "Graph Algorithms",
+          "difficulty": "hard"
+        },
+        {
+          "question_id": "f1_q7",
+          "text": "Given a list of intervals, merge all overlapping intervals. Analyze time and space complexity.",
+          "question_type": "coding",
+          "points": 15,
+          "topic": "Sorting",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "exam_id": "midterm_2024_fall",
+      "exam_date": "2024-10-20",
+      "exam_type": "midterm",
+      "total_points": 100,
+      "topics_covered": [
+        "Data Structures Basics",
+        "Big-O Notation and Complexity",
+        "Sorting"
+      ],
+      "questions": [
+        {
+          "question_id": "m2_q1",
+          "text": "Implement a queue using two stacks. Analyze the amortized time complexity of enqueue and dequeue operations.",
+          "question_type": "coding",
+          "points": 25,
+          "topic": "Data Structures Basics",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "m2_q2",
+          "text": "What is the time complexity of the following recursive function? Show your work using recurrence relations.\n\ndef mystery(n):\n    if n <= 1:\n        return 1\n    return mystery(n-1) + mystery(n-1)",
+          "question_type": "analysis",
+          "points": 20,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "hard"
+        },
+        {
+          "question_id": "m2_q3",
+          "text": "Explain the concept of algorithm stability in sorting. Give examples of stable and unstable sorting algorithms.",
+          "question_type": "short_answer",
+          "points": 15,
+          "topic": "Sorting",
+          "difficulty": "easy"
+        },
+        {
+          "question_id": "m2_q4",
+          "text": "Implement insertion sort and explain why it's efficient for nearly sorted arrays.",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Sorting",
+          "difficulty": "easy"
+        },
+        {
+          "question_id": "m2_q5",
+          "text": "Given an array, find the maximum subarray sum. Solve it in O(n) time.",
+          "question_type": "coding",
+          "points": 20,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "medium"
+        }
+      ]
+    },
+    {
+      "exam_id": "quiz_2026_spring",
+      "exam_date": "2026-02-05",
+      "exam_type": "quiz",
+      "total_points": 50,
+      "topics_covered": [
+        "Big-O Notation and Complexity",
+        "Sorting"
+      ],
+      "questions": [
+        {
+          "question_id": "q1_q1",
+          "text": "Rank the following complexities from fastest to slowest: O(n²), O(log n), O(n log n), O(1), O(2ⁿ), O(n)",
+          "question_type": "multiple_choice",
+          "points": 10,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "easy"
+        },
+        {
+          "question_id": "q1_q2",
+          "text": "What is the space complexity of merge sort? Explain why.",
+          "question_type": "short_answer",
+          "points": 10,
+          "topic": "Sorting",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "q1_q3",
+          "text": "Write pseudocode for binary search and prove its O(log n) complexity.",
+          "question_type": "coding",
+          "points": 15,
+          "topic": "Big-O Notation and Complexity",
+          "difficulty": "medium"
+        },
+        {
+          "question_id": "q1_q4",
+          "text": "When would you choose quicksort over merge sort? Consider time, space, and stability.",
+          "question_type": "short_answer",
+          "points": 15,
+          "topic": "Sorting",
+          "difficulty": "medium"
+        }
+      ]
+    }
+  ]
+}
