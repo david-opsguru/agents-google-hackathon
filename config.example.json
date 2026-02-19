@@ -1,0 +1,18 @@
+{
+  "gcp_project_id": "your-gcp-project-id",
+  "gcp_region": "us-central1",
+  "vertex_ai": {
+    "embedding_model": "text-embedding-004",
+    "llm_model": "gemini-1.5-pro",
+    "vector_search_index": "moodlemind-index",
+    "vector_search_endpoint": "moodlemind-endpoint"
+  },
+  "text_processing": {
+    "chunk_size": 1000,
+    "chunk_overlap": 200
+  },
+  "demo_mode": {
+    "enabled": true,
+    "data_directory": "data/demo"
+  }
+}
